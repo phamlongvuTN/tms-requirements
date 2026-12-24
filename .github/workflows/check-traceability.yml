@@ -6,6 +6,7 @@ on:
   workflow_dispatch:    # Cho phép chạy thủ công
 
 permissions:
+  contents: read
   issues: read
 
 jobs:
